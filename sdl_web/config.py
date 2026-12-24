@@ -78,3 +78,10 @@ SAMSHO_NLP_API_KEY = os.environ.get('SAMSHO_NLP_API_KEY', '')
 # Leave empty (or unset) to disable Google Sign-In entirely.
 # Get your client ID from: https://console.cloud.google.com/apis/credentials
 GOOGLE_CLIENT_ID = os.environ.get('GOOGLE_CLIENT_ID', '')
+
+# OCR Retention & Mobile Push Notifications (Optional)
+# Completed OCR tasks are kept for 24 hours by default so mobile users can reopen and download results.
+OCR_RETENTION_SECONDS = int(os.environ.get('OCR_RETENTION_SECONDS', 86400))
+# Path to Firebase service account JSON file (or raw JSON string) for FCM push notifications.
+FIREBASE_SERVICE_ACCOUNT_JSON = os.environ.get('FIREBASE_SERVICE_ACCOUNT_JSON', '')
+
