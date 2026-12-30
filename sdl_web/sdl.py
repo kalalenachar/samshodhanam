@@ -2171,6 +2171,7 @@ def browse():
                          current_collection=cur_col,
                          current_category=cur_cat,
                          items=paginated_items,
+                         has_next=end_idx < total,
                          total=total,
                          page=page,
                          sort=sort_key)
