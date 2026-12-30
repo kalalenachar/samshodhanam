@@ -1328,13 +1328,13 @@
             <!-- Pagination -->
             <div class="pagination">
                 {% if page > 1 %}
-                <a href="{{ url_for('browse') }}?category={{ current_category }}&collection={{ current_collection }}&sort={{ sort }}&page={{ page - 1 }}">← Previous</a>
+                <a href="{{ url_for('browse', category=current_category, collection=current_collection, sort=sort, page=page - 1) }}">← Previous</a>
                 {% endif %}
 
                 <span class="active">Page {{ page }}</span>
 
-                {% if items | length >= 24 %}
-                <a href="{{ url_for('browse') }}?category={{ current_category }}&collection={{ current_collection }}&sort={{ sort }}&page={{ page + 1 }}">Next →</a>
+                {% if has_next %}
+                <a href="{{ url_for('browse', category=current_category, collection=current_collection, sort=sort, page=page + 1) }}">Next →</a>
                 {% endif %}
             </div>
         </main>
